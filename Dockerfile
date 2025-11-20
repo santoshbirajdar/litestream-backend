@@ -21,3 +21,4 @@
 
     # Define the command to run the app
     CMD [ "node", "server.js" ]
+    
